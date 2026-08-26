@@ -1,0 +1,77 @@
+site_name: Movie Recommendation System
+site_description: Content-based movie recommender using TF-IDF and Cosine Similarity
+site_author: Vansh Sharma
+site_url: https://vansh-sharmaa.github.io/movie-recommendation-system/
+
+repo_name: Vansh-Sharmaa/movie-recommendation-system
+repo_url: https://github.com/Vansh-Sharmaa/movie-recommendation-system
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: red
+      accent: orange
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: red
+      accent: orange
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          options:
+            show_source: true
+            docstring_style: google
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - Installation: getting-started/installation.md
+      - Quick Start: getting-started/quickstart.md
+  - Methodology:
+      - Feature Engineering: methodology/feature-engineering.md
+      - TF-IDF + Cosine Similarity: methodology/tfidf-cosine.md
+  - Model Development:
+      - Training: model-development/training.md
+      - Evaluation: model-development/evaluation.md
+      - Jupyter Notebook: model-development/notebook.md
+  - Deployment:
+      - Streamlit: deployment/streamlit.md
+      - Docker: deployment/docker.md
+      - Hugging Face: deployment/hf-spaces.md
+  - API Reference: api/reference.md
+  - Architecture: architecture/overview.md
+  - Future Improvements: future-improvements.md
+  - Contributing: contributing.md
+  - Changelog: changelog.md
